@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScKaibunshoStudio Open</title>
+<link rel="icon" href="/web/mark.svg">
+<link rel="stylesheet" href="/web/ui.css">
+<link rel="stylesheet" href="/web/shell.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="/web/mark.svg" alt=""><span class="brandText">ScKaibunshoStudio</span></div>
+  <button data-act="menu" data-value="file" aria-haspopup="menu">文件</button>
+  <button data-act="menu" data-value="edit" aria-haspopup="menu">编辑</button>
+  <div id="dragbar"><span id="title"></span><small id="save" role="status"></small></div>
+  <div id="meta"></div>
+  <div id="window"><button data-win="min" title="最小化">─</button><button data-win="max" title="最大化 / 还原">□</button><button data-win="close" title="关闭">×</button></div>
+</header>
+<nav></nav>
+<main><div class="loading">正在读取本地工程…</div></main>
+<div id="popup" hidden></div>
+<div id="notice" role="status"></div>
+<dialog id="modal"></dialog>
+<dialog id="busy"></dialog>
+<input type="file" multiple hidden id="files" accept="image/jpeg,image/png,image/webp,audio/*">
+<script src="/web/stage.js"></script>
+<script src="/web/app.js"></script>
+<script src="/web/script.js"></script>
+<script src="/web/editor.js"></script>
+<script src="/web/looks.js"></script>
+<script src="/web/workspace.js"></script>
+<script src="/web/writing.js"></script>
+<script src="/web/tracks.js"></script>
+<script src="/web/cuts.js"></script>
+<script src="/web/props.js"></script>
+<script src="/web/menus.js"></script>
+<script src="/web/providers.js"></script>
+<script>boot().catch(failure)</script>
+</body>
+</html>

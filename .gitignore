@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+开放版作品/
+*.exe
+*.dll
+*.pdb
+*.exe.config
+runtime/
+.env*
